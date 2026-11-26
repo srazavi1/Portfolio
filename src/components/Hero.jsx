@@ -19,7 +19,8 @@ const Hero = () => {
           
           <h2 className="text-lg md:text-xl lg:text-2xl text-gray-300 font-medium max-w-2xl leading-relaxed">
             Data Analyst | SQL | Power BI | Python | Advanced Excel | Dashboard Specialist | Healthcare Data | Statistical Analysis <br className="hidden lg:block" />
-            Data Analyst @ Criterion Tech | M.Sc in Statistics with Mathematics</h2>
+            Data Analyst @ Criterion Tech | M.Sc. in Statistics & Mathematics
+          </h2>
           
           <p className="text-gray-400 text-base md:text-lg max-w-2xl leading-relaxed">
             I specialize in data analysis, visualization, and statistical insights using Python, SQL, Excel, and Power BI. I transform complex healthcare data into meaningful insights and actionable solutions.
@@ -52,11 +53,11 @@ const Hero = () => {
             {/* Image Container */}
             <div className="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 rounded-full border-4 border-gray-800 overflow-hidden shadow-2xl">
               <img 
-                src="/syed-suhail-raza-portfolio.png" 
+                src="/syed-suhail-raza-portfolio.jpg" 
                 alt="Syed Suhail Raza - Data Analyst" 
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 onError={(e) => {
-                  e.target.src = "/syed-suhail-raza-portfolio.jpg";
+                  e.target.src = "/syed-suhail-raza-portfolio.png";
                 }}
               />
             </div>
@@ -186,8 +187,8 @@ const Hero = () => {
                 </h4>
                 <div className="bg-gray-800/50 p-5 rounded-xl border border-gray-700/70 hover:border-blue-500/50 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <div>
-                    <h5 className="text-lg font-bold text-white">Masters in Statistics and Mathematics (M.Sc)</h5>
-                    <p className="text-gray-400 text-sm mt-0.5">R M L Avadh University Faizabad Ayodhya</p>
+                    <h5 className="text-lg font-bold text-white">Master of Science (M.Sc.) in Statistics & Mathematics</h5>
+                    <p className="text-gray-400 text-sm mt-0.5">Dr. Ram Manohar Lohia Avadh University, Ayodhya</p>
                   </div>
                   <span className="self-start sm:self-center px-3 py-1 bg-blue-950/70 text-blue-400 text-xs font-semibold rounded-full border border-blue-800/50 whitespace-nowrap">
                     Percentage: 71.06%

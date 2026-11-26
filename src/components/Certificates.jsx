@@ -7,7 +7,7 @@ const mainCertificates = [
     issuer: "Udemy",
     date: "March 2025",
     description: "Ready to elevate your programming skills and unlock new career opportunities? Welcome to 'Java & Python Programming Mastery: Learn to Code Like a Pro,' the ultimate Udemy course designed to turn you into a proficient coder in two of the most influential programming languages: Java and Python.",
-    link: "http://ude.my/UC-20cf1e2b-4064-480f-98e9-8b21b65af6a6",
+    link: "https://ude.my/UC-20cf1e2b-4064-480f-98e9-8b21b65af6a6",
     icon: <FaServer className="text-3xl" />
   },
   {
